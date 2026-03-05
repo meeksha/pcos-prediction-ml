@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.ppt
+*.pkl
+*.xlsx
+*.csv
+kaggle.json
